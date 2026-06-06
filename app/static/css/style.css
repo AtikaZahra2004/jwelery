@@ -1,3 +1,8 @@
+/* ============================================
+   JWERLY — COMPLETE RESPONSIVE style.css
+   Breakpoints: 768px (tablet), 480px (phone), 320px (small phone)
+   ============================================ */
+
 * {
     margin: 0;
     padding: 0;
@@ -9,9 +14,7 @@ body {
     overflow-x: hidden;
 }
 
-
-
-/* NAVBAR */
+/* ============ NAVBAR ============ */
 .navbar {
     position: fixed;
     top: 0;
@@ -32,56 +35,21 @@ body {
     gap: 40px;
 }
 
-
-
-/* Dropdown Box */
-.dropdown-menu {
-    position: absolute;
-    top: 30px;
-    left: 0;
-    background: white;
-    padding: 15px;
-    width: 150px;
-    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
-    display: none;
-    flex-direction: column;
-    gap: 10px;
-    z-index: 9999;
-}
-
-/* Hover Show */
-.dropdown:hover .dropdown-menu {
-    display: flex;
-}
-
-/* Dropdown Links */
-.dropdown-menu li a {
-    text-decoration: none;
-    color: black;
-    padding: 5px 0;
-    display: block;
-}
-
-
-
 .navbar ul li a {
     text-decoration: none;
     font-size: 18px;
     color: rgb(11, 11, 11);
 }
 
-
-
 .navbar .logo a img {
-  height: 14px;        /* screenshot jaisa */
-  width: auto;
-  display: block;
+    height: 14px;
+    width: auto;
+    display: block;
 }
 
 .logo-icon svg {
-  display: block;
+    display: block;
 }
-
 
 .navbar .icons span {
     font-size: 20px;
@@ -89,7 +57,7 @@ body {
     margin-left: 15px;
 }
 
-/* HAMBURGER HIDE — Desktop me nahi chahiye */
+/* Hamburger — hidden on desktop */
 #menu-toggle {
     display: none;
 }
@@ -97,10 +65,144 @@ body {
 .hamburger {
     font-size: 28px;
     cursor: pointer;
-    display: none;   /* Desktop: hide */
+    display: none;
 }
 
-/* home---6 */
+/* ============ DROPDOWN (Page menu) ============ */
+.menu-dropdown {
+    position: relative;
+    display: inline-block;
+}
+
+.menu-link {
+    text-decoration: none;
+    color: #000;
+    padding: 10px 15px;
+    display: block;
+}
+
+.menu-list {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    background: #fff;
+    min-width: 160px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+    border-radius: 6px;
+    display: none;
+    z-index: 1000;
+}
+
+.menu-list a {
+    display: block;
+    padding: 10px 15px;
+    text-decoration: none;
+    color: #333;
+}
+
+.menu-list a:hover {
+    background: #f2f2f2;
+}
+
+.menu-dropdown:hover .menu-list {
+    display: block;
+}
+
+/* ============ ICONS ============ */
+.icons {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 20px;
+}
+
+.icons span,
+.nav-user-area {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.icons i {
+    font-size: 18px;
+    color: #000;
+    cursor: pointer;
+}
+
+/* ============ USER AREA ============ */
+.nav-user-area {
+    position: relative;
+}
+
+.nav-user-logged {
+    cursor: pointer;
+}
+
+.user-avatar {
+    width: 34px;
+    height: 34px;
+    background: #824903;
+    color: #fff;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 600;
+    font-size: 16px;
+}
+
+.nav-user-icon {
+    cursor: pointer;
+}
+
+.nav-user-icon i {
+    font-size: 18px;
+}
+
+.user-dropdown {
+    position: absolute;
+    top: 48px;
+    right: 0;
+    width: 175px;
+    background: #fff;
+    border: 1px solid #eee;
+    box-shadow: 0 8px 20px rgba(0,0,0,.12);
+    display: none;
+    z-index: 9999;
+}
+
+.user-dropdown a {
+    display: block;
+    padding: 12px 15px;
+    text-decoration: none;
+    color: #333;
+    font-size: 14px;
+}
+
+.user-dropdown a:hover {
+    background: #f5f5f5;
+}
+
+.user-dropdown hr {
+    margin: 6px 0;
+    border: none;
+    border-top: 1px solid #eee;
+}
+
+/* Cart icon color */
+.fa-cart-shopping {
+    color: #6a2fd8;
+}
+
+.user-avatar-img {
+    width: 26px;
+    height: 26px;
+    border-radius: 50%;
+    object-fit: cover;
+    cursor: pointer;
+}
+
+/* ============ FOOTER ============ */
 .footer {
     padding: 60px 40px 20px;
     border-top: 2px solid #eee;
@@ -136,7 +238,6 @@ body {
     color: black;
 }
 
-/* Newsletter */
 .newsletter p {
     margin-bottom: 20px;
     line-height: 1.5;
@@ -188,7 +289,6 @@ body {
     color: #fff;
 }
 
-/* Footer bottom */
 .footer-bottom {
     margin-top: 40px;
     padding-top: 20px;
@@ -197,171 +297,8 @@ body {
     font-size: 15px;
     color: #444;
 }
-.login-modal {
-    display: none;
-    position: fixed;
-    top: 0;
-    left: 0;
-    width: 100%;
-    height: 100%;
-    background: rgba(0,0,0,0.5);
-    backdrop-filter: blur(3px);
-    justify-content: center;
-    align-items: center;
-    z-index: 9999;
-}
 
-.login-content {
-    width: 380px;
-    background: white;
-    padding: 30px;
-    border-radius: 8px;
-    position: relative;
-}
-
-.close-btn {
-    position: absolute;
-    top: 10px;
-    right: 15px;
-    cursor: pointer;
-    font-size: 24px;
-}
-
-.login-content input {
-    width: 100%;
-    padding: 10px 12px;
-    margin: 12px 0;
-    border: 1px solid #ccc;
-    border-radius: 4px;
-}
-
-.forgot {
-    display: block;
-    margin-bottom: 15px;
-    font-size: 14px;
-}
-
-.login-btn {
-    width: 100%;
-    padding: 12px;
-    background: black;
-    color: white;
-    border: none;
-    cursor: pointer;
-    margin-top: 10px;
-}
-
-.signup-text {
-    text-align: center;
-    margin-top: 15px;
-}
-.username-display {
-    font-size: 14px;
-    font-weight: 600;
-    margin-right: 10px;
-}
-
-
-
-
-/* .... */
-.user-dropdown {
-    position: relative;
-    display: inline-block;
-    cursor: pointer;
-}
-
-.username {
-    font-weight: 600;
-    margin-right: 8px;
-}
-
-.user-dropdown:hover .dropdown-menu {
-    display: block;
-}
-/* ,, */
-.user-icon {
-    font-size: 18px;
-    cursor: pointer;
-    padding: 4px;
-}
-
-.user-dropdown {
-    position: relative;
-    display: inline-block;
-}
-
-.user-dropdown,
-#login-btn {
-    position: relative;
-    z-index: 9999;   /* 🔥 VERY IMPORTANT */
-    cursor: pointer;
-}
-
-.user-dropdown:hover .dropdown-menu {
-    display: block;
-}
-
-
-
-.user-dropdown {
-    position: relative;
-    display: inline-block;
-}
-
-.user-icon {
-    font-size: 20px;
-    cursor: pointer;
-    padding: 4px;
-}
-
-/* DROPDOWN HIDDEN BY DEFAULT */
-.dropdown-menu {
-    position: absolute;
-    top: 45px;
-    right: 0;
-    background: white;
-    width: 190px;
-    border-radius: 8px;
-    padding: 10px 0;
-    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
-    opacity: 0;
-    visibility: hidden;
-    transform: translateY(10px);
-    transition: all 0.25s ease;
-    z-index: 2000;
-}
-
-/* WHEN VISIBLE */
-.dropdown-menu.show {
-    opacity: 1;
-    visibility: visible;
-    transform: translateY(0);
-}
-
-.dropdown-menu a {
-    display: block;
-    padding: 10px 15px;
-    color: black;
-    text-decoration: none;
-    font-size: 15px;
-}
-
-.dropdown-menu a:hover {
-    background: #f3f3f3;
-}
-
-
-
-.user-icon-img {
-    width: 24px;
-    height: 24px;
-    cursor: pointer;
-}
-
-/* home-7 */
-
-/* Overlay */
+/* ============ MINI CART ============ */
 .cart-overlay {
     position: fixed;
     top: 0;
@@ -378,7 +315,6 @@ body {
     display: block;
 }
 
-/* Mini Cart Drawer */
 .mini-cart {
     position: fixed;
     top: 0;
@@ -398,7 +334,6 @@ body {
     right: 0;
 }
 
-/* Header */
 .mini-cart-header {
     display: flex;
     justify-content: space-between;
@@ -421,7 +356,6 @@ body {
     color: #000;
 }
 
-/* Footer */
 .mini-cart-footer {
     margin-top: 20px;
     border-top: 1px solid #ddd;
@@ -440,7 +374,6 @@ body {
     transition: 0.3s;
 }
 
-/* View Cart Button */
 .view-cart {
     background: #000;
     color: white;
@@ -450,7 +383,6 @@ body {
     background: #111;
 }
 
-/* Checkout Button */
 .checkout {
     background: #f4f4f4;
     color: black;
@@ -459,35 +391,6 @@ body {
 .checkout:hover {
     background: #e2e2e2;
 }
-
-
-
-.mini-cart {
-    position: fixed;
-    right: -400px;
-    top: 0;
-    width: 350px;
-    height: 100%;
-    background: white;
-    box-shadow: -3px 0 10px rgba(0,0,0,.3);
-    transition: 0.4s;
-    z-index: 9999;
-    padding: 20px;
-    overflow-y: auto;
-}
-
-.mini-cart.open { right: 0; }
-
-.cart-overlay {
-    position: fixed;
-    top: 0; left: 0;
-    width: 100%; height: 100%;
-    background: rgba(0,0,0,.4);
-    display: none;
-    z-index: 9998;
-}
-
-.cart-overlay.active { display: block; }
 
 .mini-cart-item {
     display: flex;
@@ -507,9 +410,7 @@ body {
     width: 25px;
 }
 
-
-/* ========== HERO SECTION ========== */
-
+/* ============ HERO SECTION ============ */
 .hero-section {
     position: relative;
     height: 100vh;
@@ -533,7 +434,6 @@ body {
     opacity: 1;
 }
 
-/* TEXT ON HERO */
 .hero-text {
     position: absolute;
     top: 50%;
@@ -568,47 +468,56 @@ body {
     color: black;
 }
 
+/* ============ AUTH MODAL ============ */
+.user-auth-overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,0.6);
+    display: none;
+    justify-content: center;
+    align-items: center;
+    z-index: 10000;
+}
 
-
-/* sighup */
-.auth-modal {
-    width: 350px;
+.user-auth-container {
+    width: 420px;
     background: #fff;
-    padding: 20px;
+    position: relative;
+    max-height: 90vh;
+    overflow-y: auto;
 }
 
-.auth-tabs {
-    display: flex;
-    margin-bottom: 20px;
+.auth-banner img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
 }
 
-.tab-btn {
-    flex: 1;
-    padding: 10px;
-    border: none;
-    background: #eee;
-    cursor: pointer;
-    font-weight: bold;
-}
-
-.tab-btn.active {
-    background: #000;
-    color: #fff;
-}
-
-.auth-modal form {
+.auth-form {
+    padding: 25px;
     display: none;
 }
 
-.auth-modal form.active {
-    display: block;
+.auth-form h2 {
+    margin-bottom: 20px;
 }
 
-.auth-modal input {
+.auth-input {
     width: 100%;
-    padding: 10px;
-    margin-bottom: 12px;
-    border: 1px solid #ccc;
+    padding: 12px;
+    margin-bottom: 15px;
+    border: 1px solid #ddd;
+}
+
+.auth-password-wrapper {
+    position: relative;
+}
+
+.auth-password-wrapper span {
+    position: absolute;
+    right: 12px;
+    top: 12px;
+    cursor: pointer;
 }
 
 .auth-btn {
@@ -620,64 +529,51 @@ body {
     cursor: pointer;
 }
 
-.auth-modal {
+.auth-forgot-link {
+    display: inline-block;
+    margin-bottom: 15px;
+    font-size: 14px;
+}
+
+.auth-switch-text {
+    text-align: center;
+    margin-top: 15px;
+}
+
+.auth-switch-text span {
+    cursor: pointer;
+    text-decoration: underline;
+}
+
+.auth-close-btn {
+    position: absolute;
+    top: 10px;
+    right: 15px;
+    font-size: 24px;
+    cursor: pointer;
+    z-index: 10;
+    background: rgba(255,255,255,0.8);
+    border-radius: 50%;
+    width: 32px;
+    height: 32px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* ============ MISC ============ */
+.login-modal {
     display: none;
     position: fixed;
-    inset: 0;
-    background: rgba(0,0,0,.6);
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.5);
+    backdrop-filter: blur(3px);
     justify-content: center;
     align-items: center;
     z-index: 9999;
-}
-
-.auth-box {
-    width: 360px;
-    background: #fff;
-    padding: 25px;
-    border-radius: 8px;
-    position: relative;
-}
-
-.auth-close {
-    position: absolute;
-    top: 10px;
-    right: 14px;
-    font-size: 22px;
-    cursor: pointer;
-}
-
-.auth-tabs {
-    display: flex;
-    margin-bottom: 15px;
-}
-
-.auth-tabs .tab {
-    flex: 1;
-    padding: 10px;
-    border: none;
-    cursor: pointer;
-    background: #eee;
-}
-
-.auth-tabs .tab.active {
-    background: #000;
-    color: #fff;
-}
-
-.auth-form input {
-    width: 100%;
-    padding: 10px;
-    margin-bottom: 12px;
-    border: 1px solid #ccc;
-}
-
-.auth-form button {
-    width: 100%;
-    padding: 10px;
-    background: #000;
-    color: #fff;
-    border: none;
-    cursor: pointer;
 }
 
 .hidden {
@@ -689,309 +585,38 @@ body {
     font-size: 14px;
 }
 
-/* ertyu */
-.user-auth-overlay{
-    position: fixed;
-    inset: 0;
-    background: rgba(0,0,0,0.6);
-    display: none;
-    justify-content: center;
-    align-items: center;
-    z-index: 1000;
-}
+/* ================================================
+   RESPONSIVE BREAKPOINT — 768px (Tablet / Large Phone)
+   ================================================ */
+@media (max-width: 768px) {
 
-.user-auth-container{
-    width: 420px;
-    background: #fff;
-    position: relative;
-}
-
-.auth-banner img{
-    width: 100%;
-    height: 180px;
-    object-fit: cover;
-}
-
-.auth-form{
-    padding: 25px;
-    display: none;
-}
-
-.auth-form h2{
-    margin-bottom: 20px;
-}
-
-.auth-input{
-    width: 100%;
-    padding: 12px;
-    margin-bottom: 15px;
-    border: 1px solid #ddd;
-}
-
-.auth-password-wrapper{
-    position: relative;
-}
-
-.auth-password-wrapper span{
-    position: absolute;
-    right: 12px;
-    top: 12px;
-    cursor: pointer;
-}
-
-.auth-btn{
-    width: 100%;
-    padding: 12px;
-    background: #000;
-    color: #fff;
-    border: none;
-    cursor: pointer;
-}
-
-.auth-forgot-link{
-    display: inline-block;
-    margin-bottom: 15px;
-    font-size: 14px;
-}
-
-.auth-switch-text{
-    text-align: center;
-    margin-top: 15px;
-}
-
-.auth-switch-text span{
-    cursor: pointer;
-    text-decoration: underline;
-}
-
-.auth-close-btn{
-    position: absolute;
-    top: 10px;
-    right: 15px;
-    font-size: 24px;
-    cursor: pointer;
-}
-
-
-/* - */
-.nav-user-area{
-    position: relative;
-}
-
-/* Avatar */
-.nav-user-logged{
-    cursor: pointer;
-}
-
-.user-avatar{
-    width: 40px;
-    height: 40px;
-    background: #000;
-    color: #fff;
-    border-radius: 50%;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    font-weight: bold;
-}
-
-/* Dropdown */
-.user-dropdown{
-    position: absolute;
-    top: 55px;
-    right: 0;
-    width: 180px;
-    background: #fff;
-    border: 1px solid #eee;
-    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
-    display: none;
-    z-index: 999;
-}
-
-.user-dropdown a{
-    display: block;
-    padding: 12px 15px;
-    text-decoration: none;
-    color: #333;
-    font-size: 14px;
-}
-
-.user-dropdown a:hover{
-    background: #f5f5f5;
-}
-
-.user-dropdown hr{
-    margin: 5px 0;
-    border: none;
-    border-top: 1px solid #eee;
-}
-
-
-/* -----drop */
-.menu-dropdown {
-    position: relative;
-    display: inline-block;
-}
-
-.menu-link {
-    text-decoration: none;
-    color: #000;
-    padding: 10px 15px;
-    display: block;
-}
-
-/* Dropdown box */
-.menu-list {
-    position: absolute;
-    top: 100%;
-    left: 0;
-    background: #fff;
-    min-width: 160px;
-    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
-    border-radius: 6px;
-    display: none;
-    z-index: 1000;
-}
-
-/* Dropdown links */
-.menu-list a {
-    display: block;
-    padding: 10px 15px;
-    text-decoration: none;
-    color: #333;
-}
-
-.menu-list a:hover {
-    background: #f2f2f2;
-}
-
-/* Show dropdown on hover */
-.menu-dropdown:hover .menu-list {
-    display: block;
-}
-
-
-/* hh */
-/* ICONS WRAPPER */
-.icons{
-    display: flex;
-    align-items: center;
-    justify-content: flex-end;
-    gap: 20px;
-}
-
-/* COMMON ICON STYLE */
-.icons span,
-.nav-user-area{
-    display: flex;
-    align-items: center;
-    justify-content: center;
-}
-
-.icons i{
-    font-size: 18px;
-    color: #000;
-    cursor: pointer;
-}
-
-/* USER AREA */
-.nav-user-area{
-    position: relative;
-}
-
-/* USER AVATAR */
-.nav-user-logged{
-    cursor: pointer;
-}
-
-.user-avatar{
-    width: 24px;
-    height: 24px;
-    background: #824903;
-    color: #110d0d;
-    border-radius: 50%;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    font-weight: 600;
-    font-size: 80px;
-}
-
-/* USER ICON (BEFORE LOGIN) */
-.nav-user-icon i{
-    font-size: 18px;
-}
-
-/* DROPDOWN */
-.user-dropdown{
-    position: absolute;
-    top: 48px;
-    right: 0;
-    width: 170px;
-    background: #fff;
-    border: 1px solid #eee;
-    box-shadow: 0 8px 20px rgba(0,0,0,.12);
-    display: none;
-    z-index: 999;
-}
-
-.user-dropdown a{
-    display: block;
-    padding: 12px 15px;
-    text-decoration: none;
-    color: #333;
-    font-size: 14px;
-}
-
-.user-dropdown a:hover{
-    background: #f5f5f5;
-}
-
-.user-dropdown hr{
-    margin: 6px 0;
-    border: none;
-    border-top: 1px solid #eee;
-}
-
-/* CART COLOR */
-.fa-cart-shopping{
-    color: #6a2fd8;
-}
-
-.user-avatar-img{
-    width: 26px;
-    height: 26px;
-    border-radius: 50%;
-    object-fit: cover;
-    cursor: pointer;
-}
-/* ===============================
-   MEDIA QUERY : 320px MOBILE
-   =============================== */
-@media (max-width: 320px) {
-
-    body {
-        overflow-x: hidden;
-    }
-
-    /* ---------- NAVBAR ---------- */
+    /* NAVBAR */
     .navbar {
-        padding: 12px 15px;
+        padding: 15px 20px;
+        position: fixed;
     }
 
-    .logo svg {
-        width: 55px;
-        height: auto;
+    .hamburger {
+        display: block;
+        font-size: 26px;
+        color: #000;
+        order: 3;
+        z-index: 1001;
     }
 
     nav {
         position: fixed;
-        top: 60px;
+        top: 0;
         left: -100%;
-        width: 50%;
-        background: #a18458;
-        transition: 0.3s ease;
-        z-index: 999;
+        width: 75%;
+        max-width: 300px;
+        height: 100vh;
+        background: #fff;
+        padding: 80px 20px 30px;
+        box-shadow: 4px 0 20px rgba(0,0,0,0.15);
+        transition: left 0.35s ease;
+        z-index: 1000;
+        overflow-y: auto;
     }
 
     #menu-toggle:checked ~ nav {
@@ -1004,30 +629,17 @@ body {
     }
 
     nav ul li {
-        border-bottom: 1px solid #eee;
+        border-bottom: 1px solid #f0f0f0;
     }
 
     nav ul li a {
-        padding: 5px;
-        font-size: 10px;
+        padding: 14px 8px;
+        font-size: 16px;
         display: block;
-        align-items: center;
-        justify-content: center;
-        text-align: center;
+        color: #222;
     }
 
-    .hamburger {
-        display: block;
-        font-size: 24px;
-    }
-    
-.navbar ul {
-    display: flex;
-    list-style: none;
-    gap: 10px;
-}
-
-    /* ---------- DROPDOWN (PAGE) ---------- */
+    /* Page dropdown in mobile */
     .menu-dropdown {
         width: 100%;
     }
@@ -1035,136 +647,74 @@ body {
     .menu-list {
         position: static;
         box-shadow: none;
+        border: none;
+        background: #f9f9f9;
+        padding-left: 15px;
         width: 100%;
+        border-radius: 0;
     }
 
-    /* ---------- ICONS ---------- */
+    .menu-list a {
+        font-size: 14px;
+        padding: 10px 8px;
+    }
+
+    .menu-dropdown:hover .menu-list {
+        display: block;
+    }
+
+    /* Icons */
     .icons {
-        gap: 12px;
+        gap: 14px;
     }
 
     .icons i {
-        font-size: 16px;
+        font-size: 17px;
     }
 
     .user-avatar {
-        width: 22px;
-        height: 22px;
-        font-size: 12px;
+        width: 30px;
+        height: 30px;
+        font-size: 14px;
     }
 
-    /* ---------- USER DROPDOWN ---------- */
-    /* .user-dropdown {
-        width: 100%;
-        right: 0;
-        left: 0;
-        top: 50px;
-    } */
-    /* ===============================
-   USER DROPDOWN – 320px MOBILE
-================================ */
-
-
-      .user-dropdown {
+    /* User dropdown on tablet */
+    .user-dropdown {
         position: fixed;
-        top: 60px;
-        right: 20px;
-        width: 50%;
-        max-width: 280px;
-        background: #fff;
-        box-shadow: 0 6px 18px rgba(0, 0, 0, 0.2);
-        border-radius: 5px;
-        padding: 10px 0;
+        top: 65px;
+        right: 10px;
+        width: 200px;
         z-index: 10000;
     }
 
-  .user-dropdown a {
-    display: block;
-    padding: 12px 16px;
-    font-size: 14px;
-    color: #222;
-    text-decoration: none;
-  }
-
-  .user-dropdown a:hover {
-    background: #f5f5f5;
-  }
-
-  .user-dropdown hr {
-    margin: 8px 0;
-  }
-
-  /* Mobile pe hover kaam nahi karta */
-  .user-dropdown:hover .dropdown-menu {
-    display: none;
-  }
-
-
-
-
-    /* ---------- HERO SECTION ---------- */
-    .hero-section {
-        height: 65vh;
-    }
-
-    .hero-text {
-        left: 6%;
-        right: 6%;
-    }
-
-    .hero-text h1 {
-        font-size: 32px;
-        line-height: 1.2;
-    }
-
-    .hero-text p {
-        font-size: 14px;
-    }
-
-    .hero-btn {
-        padding: 10px 22px;
-        font-size: 14px;
-    }
-
-    /* ---------- AUTH MODAL ---------- */
-    .user-auth-container {
-        width: 95%;
-    }
-
-    .auth-banner img {
-        height: 140px;
-    }
-
-    .auth-form {
-        padding: 18px;
-    }
-
-    /* ---------- MINI CART ---------- */
+    /* Mini Cart */
     .mini-cart {
-        width: 100%;
-        right: -100%;
+        width: 320px;
+        right: -340px;
     }
 
-    .mini-cart.open {
-        right: 0;
+    /* Auth Modal */
+    .user-auth-container {
+        width: 90%;
+        max-width: 420px;
     }
 
-    /* ---------- FOOTER ---------- */
+    /* Footer */
     .footer {
-        padding: 40px 20px 20px;
+        padding: 50px 25px 20px;
     }
 
     .footer-container {
-        grid-template-columns: 1fr;
+        grid-template-columns: repeat(2, 1fr);
         gap: 35px;
     }
 
     .footer-col h3 {
-        font-size: 14px;
+        font-size: 15px;
     }
 
     .footer-col ul li {
-        font-size: 14px;
+        font-size: 15px;
     }
 
     .subscribe-box {
@@ -1176,12 +726,322 @@ body {
     .subscribe-box button {
         width: 100%;
     }
+}
+
+/* ================================================
+   RESPONSIVE BREAKPOINT — 480px (Mobile Phone)
+   ================================================ */
+@media (max-width: 480px) {
+
+    /* NAVBAR */
+    .navbar {
+        padding: 12px 16px;
+    }
+
+    .logo-icon svg {
+        width: 55px;
+        height: auto;
+    }
+
+    nav {
+        width: 80%;
+    }
+
+    nav ul li a {
+        padding: 13px 8px;
+        font-size: 15px;
+    }
+
+    .hamburger {
+        font-size: 24px;
+    }
+
+    .icons {
+        gap: 12px;
+    }
+
+    .icons i {
+        font-size: 16px;
+    }
+
+    .user-avatar {
+        width: 28px;
+        height: 28px;
+        font-size: 13px;
+    }
+
+    /* User dropdown */
+    .user-dropdown {
+        position: fixed;
+        top: 62px;
+        right: 8px;
+        width: 180px;
+        z-index: 10000;
+    }
+
+    /* Mini Cart full width on phone */
+    .mini-cart {
+        width: 100%;
+        right: -100%;
+    }
+
+    .mini-cart.open {
+        right: 0;
+    }
+
+    /* Auth modal */
+    .user-auth-container {
+        width: 96%;
+    }
+
+    .auth-banner img {
+        height: 150px;
+    }
+
+    .auth-form {
+        padding: 18px;
+    }
+
+    /* Hero */
+    .hero-section {
+        height: 70vh;
+    }
+
+    .hero-text {
+        left: 5%;
+        right: 5%;
+    }
+
+    .hero-text h1 {
+        font-size: 38px;
+        line-height: 1.2;
+    }
+
+    .hero-text p {
+        font-size: 14px;
+    }
+
+    .hero-btn {
+        padding: 10px 24px;
+        font-size: 14px;
+    }
+
+    /* Footer */
+    .footer {
+        padding: 40px 16px 20px;
+    }
+
+    .footer-container {
+        grid-template-columns: 1fr 1fr;
+        gap: 25px;
+    }
+
+    .footer-col h3 {
+        font-size: 14px;
+        margin-bottom: 14px;
+    }
+
+    .footer-col ul li {
+        font-size: 14px;
+        margin: 8px 0;
+    }
+
+    .subscribe-box input,
+    .subscribe-box button {
+        width: 100%;
+        font-size: 14px;
+        padding: 12px;
+    }
 
     .social-icons {
-        justify-content: flex-start;
+        gap: 10px;
+    }
+
+    .social-icons span {
+        width: 35px;
+        height: 35px;
+        font-size: 16px;
     }
 
     .footer-bottom {
         font-size: 13px;
+        margin-top: 25px;
+    }
+}
+
+/* ================================================
+   RESPONSIVE BREAKPOINT — 320px (Very Small Phone)
+   ================================================ */
+@media (max-width: 320px) {
+
+    body {
+        overflow-x: hidden;
+    }
+
+    /* NAVBAR */
+    .navbar {
+        padding: 10px 12px;
+    }
+
+    .logo-icon svg {
+        width: 50px;
+        height: auto;
+    }
+
+    nav {
+        top: 55px;
+        width: 85%;
+    }
+
+    nav ul li a {
+        padding: 12px 6px;
+        font-size: 14px;
+    }
+
+    .hamburger {
+        font-size: 22px;
+    }
+
+    .icons {
+        gap: 10px;
+    }
+
+    .icons i {
+        font-size: 15px;
+    }
+
+    .user-avatar {
+        width: 26px;
+        height: 26px;
+        font-size: 12px;
+    }
+
+    /* Page dropdown */
+    .menu-dropdown {
+        width: 100%;
+    }
+
+    .menu-list {
+        position: static;
+        box-shadow: none;
+        width: 100%;
+    }
+
+    /* User dropdown */
+    .user-dropdown {
+        position: fixed;
+        top: 58px;
+        right: 8px;
+        width: 160px;
+        max-width: 90vw;
+        background: #fff;
+        box-shadow: 0 6px 18px rgba(0, 0, 0, 0.2);
+        border-radius: 5px;
+        padding: 8px 0;
+        z-index: 10000;
+    }
+
+    .user-dropdown a {
+        padding: 10px 14px;
+        font-size: 13px;
+    }
+
+    .user-dropdown hr {
+        margin: 6px 0;
+    }
+
+    /* Mini Cart */
+    .mini-cart {
+        width: 100%;
+        right: -100%;
+        padding: 15px;
+    }
+
+    .mini-cart.open {
+        right: 0;
+    }
+
+    /* Auth Modal */
+    .user-auth-container {
+        width: 98%;
+    }
+
+    .auth-banner img {
+        height: 130px;
+    }
+
+    .auth-form {
+        padding: 15px;
+    }
+
+    /* Hero */
+    .hero-section {
+        height: 65vh;
+    }
+
+    .hero-text {
+        left: 5%;
+        right: 5%;
+    }
+
+    .hero-text h1 {
+        font-size: 28px;
+        line-height: 1.2;
+    }
+
+    .hero-text p {
+        font-size: 13px;
+    }
+
+    .hero-btn {
+        padding: 9px 20px;
+        font-size: 13px;
+    }
+
+    /* Footer */
+    .footer {
+        padding: 35px 12px 15px;
+    }
+
+    .footer-container {
+        grid-template-columns: 1fr;
+        gap: 28px;
+    }
+
+    .footer-col h3 {
+        font-size: 13px;
+    }
+
+    .footer-col ul li {
+        font-size: 13px;
+        margin: 7px 0;
+    }
+
+    .subscribe-box {
+        flex-direction: column;
+        gap: 8px;
+    }
+
+    .subscribe-box input,
+    .subscribe-box button {
+        width: 100%;
+        font-size: 13px;
+        padding: 10px;
+    }
+
+    .social-icons {
+        justify-content: flex-start;
+        gap: 8px;
+    }
+
+    .social-icons span {
+        width: 32px;
+        height: 32px;
+        font-size: 14px;
+    }
+
+    .footer-bottom {
+        font-size: 12px;
+        margin-top: 20px;
     }
 }
